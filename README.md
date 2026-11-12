@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working on: Sharpening my problem-solving skills on Codeforces and building a strong foundation in C++<br><br>👯 I'm looking to collaborate on: Small game projects, game jams, and beginner-friendly open-source projects<br><br>🤝 I'm looking forward to : Getting started with game development in C++ and Unreal Engine<br><br>🌱 I'm currently learning: C++, Data Structures & Algorithms, and Object-Oriented Programming<br><br>💬 Ask me about: C#, OOP, Data Structures, Competitive Programming, & C++<br><br>⚡ Fun fact: I'm a passionate gamer studying Computer Science so I can build the games I love playing
+🔭 I'm currently working on: Sharpening my problem-solving skills on Codeforces and building a strong foundation in C++<br><br>👯 I'm looking to collaborate on: Small game projects, game jams, and beginner-friendly open-source projects<br><br>🤝 I'm looking forward to : Getting started with game development in C++ and Unreal Engine<br><br>🌱 I'm currently learning: C++, Data Structures & Algorithms<br><br>💬 Ask me about: C#, OOP, Data Structures, Competitive Programming, & C++<br><br>⚡ Fun fact: I'm a passionate gamer studying Computer Science so I can build the games I love playing
 
 
 ## 🌐 Socials:
