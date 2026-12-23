@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Yassin Konafa!
 
-### 🧠 Strong Programmer First • C++ Core • DSA & Problem Solving • Game Dev & .NET
+### 🧠 Strong Programmer First • C++ Core • DSA & Problem Solving • Game Dev
 
 > *"Strong programming fundamentals first, clean architecture and memory awareness in C++, and relentless problem-solving."*
 
@@ -9,8 +9,8 @@
 ## 💫 About Me
 
 - 🧠 **Core Identity:** Strong in **core programming fundamentals & problem-solving first**, with **C++** as my primary language for low-level control, OOP design, and performance.
-- ⚙️ **Data Structures & Algorithms:** Building custom data structures from scratch, analyzing complexity, and sharpening algorithmic thinking on **Codeforces** and contest platforms.
 - 🎮 **Game Development Focus:** Moving into **C++ and Unreal Engine 5** gameplay systems, architecture, and indie/co-op game projects.
+- ⚙️ **Data Structures & Algorithms:** Building custom data structures from scratch, analyzing complexity, and sharpening algorithmic thinking on **Codeforces** and contest platforms.
 - 🧱 **Broader Engineering Stack:** Experienced with **C#**, **OOP**, **SQL**, and layered **3-Tier** desktop/data applications.
 - 👯 **Open to Collaborate:** Small game projects, game jams, algorithmic/DSA practice, and beginner-friendly open-source projects.
 - ⚡ **Fun Fact:** A Computer Science student and passionate gamer building the kinds of systems and games I love playing.
