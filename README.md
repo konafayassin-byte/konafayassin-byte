@@ -1,74 +1,39 @@
-# 👋 Hey, I'm Yassin Konafa!
+# Hey, I'm Yassin Konafa 👋
 
-### 🧠 Strong Programmer First • C++ Core • DSA & Problem Solving • Game Dev
+**Computer Science Undergraduate • C++ & Systems Foundations • Aspiring Gameplay Programmer (UE5 / GAS)**
 
-> *"Strong programming fundamentals first, clean architecture and memory awareness in C++, and relentless problem-solving."*
-
----
-
-## 💫 About Me
-
-- 🧠 **Core Identity:** Strong in **core programming fundamentals & problem-solving first**, with **C++** as my primary language for low-level control, OOP design, and performance.
-- 🎮 **Game Development Focus:** Moving into **C++ and Unreal Engine 5** gameplay systems, architecture, and indie/co-op game projects.
-- ⚙️ **Data Structures & Algorithms:** Building custom data structures from scratch, analyzing complexity, and sharpening algorithmic thinking on **Codeforces** and contest platforms.
-- 🧱 **Broader Engineering Stack:** Experienced with **C#**, **OOP**, **SQL**, and layered **3-Tier** desktop/data applications.
-- 👯 **Open to Collaborate:** Small game projects, game jams, algorithmic/DSA practice, and beginner-friendly open-source projects.
-- ⚡ **Fun Fact:** A Computer Science student and passionate gamer building the kinds of systems and games I love playing.
+> Engineering-first mindset: strong C++ fundamentals, complexity awareness, clean modular architecture, and disciplined problem-solving.
 
 ---
 
-## 🌐 Connect With Me
-
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Sona_agd3_nas)
-[![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?style=for-the-badge&logo=Twitch&logoColor=white)](https://twitch.tv/Sona_Agd3_Nas)
-[![X](https://img.shields.io/badge/X-000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/@Dev_Yassin_KO)
-[![Email](https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:konafayassin@gmail.com)
+## 🎯 Current Focus & Positioning
+- **Proven Foundations:** C++ (procedural & OOP), Data Structures & Algorithms, competitive problem-solving, and C# / .NET Windows Forms + SQL Server (3-Tier architecture).
+- **Active Specialization:** Transitioning into **Unreal Engine 5 C++** and **Gameplay Ability System (GAS)** through structured prototypes and technical documentation.
+- **Engineering Habits:** Daily Git/GitHub workflows, incremental commits, and reproducible builds over passive tutorial consumption.
 
 ---
 
-## 💻 Core Tech Stack
-
-**Primary Language & Systems:**
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white)
-
-**Additional Languages & Tools:**
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+## 🧱 Selected Work & Highlights
+- **3-Tier Desktop & SQL Systems:** Built modular C# Windows Forms applications backed by SQL Server (including independent work on the People module & UI in a DVLD-style management workflow).
+- **Algorithmic Problem Solving:** Active practice and upsolving on [Codeforces](https://codeforces.com/profile/YASSIN_KONAFA) (`YASSIN_KONAFA`).
+- **C++ Utilities & Practice:** Console tools, file/matrix processing, and data-structure implementations focused on clarity and edge cases.
 
 ---
 
-## 📊 GitHub Stats & Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=konafayassin-byte&theme=radical&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=konafayassin-byte&theme=radical&hide_border=false" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=konafayassin-byte&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-</p>
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=konafayassin-byte&theme=dark&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies" />
-</p>
-
-### 🔝 Top Contributed Repo
-
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=konafayassin-byte&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repo" />
-</p>
-
-### ✍️ Random Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
-</p>
+## 🛠️ Tech Stack
+- **Core:** C++, C#, SQL (T-SQL / SQL Server)
+- **Tools & Workflow:** Git, GitHub, Visual Studio, VS Code, Windows Terminal, SSMS
+- **Target Ecosystem:** Unreal Engine 5 (C++ / Gameplay Framework / GAS — in progress)
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=konafayassin-byte&icon=0&color=0" alt="Profile Views" />
-</p>
+## 🤝 Collaboration
+Open to **small game jams**, **C++/DSA study & code reviews**, and **scoped gameplay prototypes** with clear specifications and pull-request workflows.
+
+---
+
+## 📫 Connect
+- **Email:** konafayassin@gmail.com
+- **LinkedIn:** [yassin-konafa-30896737b](https://www.linkedin.com/in/yassin-konafa-30896737b)
+- **Codeforces:** [YASSIN_KONAFA](https://codeforces.com/profile/YASSIN_KONAFA)
+- **Location:** Sohag, Egypt
